@@ -1,58 +1,38 @@
-# OpenRoad
+# SIGNAL//NOISE — THE FOCUS ROOM
 
-A lightweight browser driving simulator with an original circuit time trial and a fictional Bengaluru free-drive district. Built from procedural geometry with no third-party vehicle models or paid asset dependencies.
+A compact 3D browser game about deciding which interruptions deserve your attention. Read the message, look at the surrounding context, then place it in **NOW**, **BATCH**, or **MUTE**. Protecting focus leaves room for the assignment; reflexive switching creates Context-Switch Debt.
 
-**Play:** https://openroad-gamma.vercel.app
+## Play
+
+Choose one of three short shifts: **Exam Tomorrow**, **Group Project Chaos**, or **Deadline Storm**. Each has locally authored messages with evidence and a ground-truth best response. The Echo Lens reveals the rationale twice per shift. Focus Mode protects a brief work interval. Your decisions change assignment progress, debt, the room’s atmosphere, and the final score. Your personal best is saved in this browser.
+
+The 3D room is a stylised study diorama. Orbit with pointer drag; use the clearly labeled decision buttons for reliable mouse, keyboard, and touch access. No account, API key, or external game service is needed.
+
+## Technology
+
+React, TypeScript, Vite, Three.js, React Three Fiber, Drei, and lucide-react. No external AI; scenarios and scoring run locally.
 
 ## Run locally
 
 ```sh
 npm install
 npm run dev
-```
-
-## Controls
-
-- W / ↑ accelerate · S / ↓ brake and reverse · A / D steer
-- C switches between chase, cockpit, and hood views
-- R resets the car · Escape is not currently bound; use Pause
-- Drive close to a landmark and use the on-screen prompt to interact
-
-## Current experience
-
-- Procedurally generated club circuit and compact Bengaluru-inspired street district
-- Three selectable fictional everyday vehicle profiles
-- Keyboard driving, reverse, steering, animated wheels, and chase, cockpit, and hood camera views
-- Circuit time-trial session with lap timing and track map
-- Live speed and fuel displays, district map, landmark interactions, and simple mission tracking
-- Fuel top-ups, cafe orders, parking challenge, and time-of-day settings
-
-## Architecture
-
-Vite serves a React and TypeScript app. React Three Fiber renders the Three.js environment. The city is built from reusable procedural building, street, and vehicle components in `src/App.tsx`; the HUD and interactions are React state; `src/style.css` defines the responsive interface.
-
-## Configuration
-
-No API keys or external services are required. A future server-side Gemini integration could use a server-only `GEMINI_API_KEY`; do not place private keys in `VITE_*` variables because those are shipped to browsers. Weather currently uses a local simulated setting.
-
-## Production
-
-```sh
+npm run test
 npm run build
-npm run preview
 ```
 
-## Demo storyboard (60–90 seconds)
+## Scoring
 
-1. (0–10s) Open on the title, introduce the quiet neighbourhood.
-2. (10–25s) Start driving; show acceleration, steering, and the chase view.
-3. (25–40s) Follow the district map toward Monsoon Fuel and refuel.
-4. (40–55s) Cruise to Kaapi Corner and place an order.
-5. (55–70s) Show the parking interaction and mission list.
-6. (70–85s) Switch time of day, show the compact streets, end on the OpenRoad title.
+The score is bounded from 0 to 1,000 and combines completed work, correct decisions, context debt, and messages safely batched. The debt is a game abstraction, not a clinical measure. See [SCORING.md](SCORING.md).
+
+## Validation
+
+Scenario data and decision outcomes are covered by Vitest tests. The room is generated from local geometry and does not require model or texture downloads. See [TESTING.md](TESTING.md).
+
+## Known limitations
+
+The room is an interactive 3D scene and can be orbited, while decisions use accessible UI buttons rather than dragging notification objects into physical stations. The Focus Mode timer is short and visual. Audio is not included. No external player study has been conducted. Vercel URL will be added after a verified deployment.
 
 ## Credits
 
-All displayed buildings, vehicle geometry, road layout, signs, and interactions are original procedural work for OpenRoad. No third-party game assets or models are used. UI icons are from Lucide (ISC). Fonts load from Google Fonts: DM Sans, DM Mono, Playfair Display.
-
-
+All game writing, scenario data, and geometry are original for this project. Fonts are loaded from Google Fonts with browser fallbacks; gameplay remains usable without them. See [ASSET_CREDITS.md](ASSET_CREDITS.md).
