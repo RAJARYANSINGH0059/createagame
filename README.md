@@ -4,11 +4,11 @@
 
 ## Play
 
-Production: [odd-signal-frontier.vercel.app](https://odd-signal-frontier.vercel.app/) (stable URL will be confirmed after deployment)
+Production: [odd-signal-frontier.vercel.app](https://odd-signal-frontier.vercel.app/)
 
-Start an expedition, walk with **WASD**, and experiment with five tools: Echo Lens, Resonance Probe, Gravity Shifter, Prism, and Chrono Marker. Every signal gate has three hidden settings. The tools reveal different evidence and alter the 3D gate. Test the combination, open the gate, earn shards, and add its rule to the Codex. Walk past a chunk edge to stream the next deterministic region.
+Continue a saved run, start a fresh expedition, or open a challenge link. Walk with **WASD** and experiment with five tools: Echo Lens, Resonance Probe, Gravity Shifter, Prism, and Chrono Marker. Every signal gate has three hidden settings. The tools reveal different evidence and alter the 3D gate. Test the combination, open the gate, earn shards, and add its rule to the Codex. Walk past a chunk edge to stream the next deterministic region.
 
-Turn on **Dual Observer** for local shared-keyboard exploration: Observer A uses WASD, Observer B uses arrow keys. Their clue permissions are asymmetric; A can reveal the rule and gravity notes, B can reveal the spectrum note. Challenge links carry an expedition seed and coordinates.
+Turn on **Dual Observer** for local shared-keyboard exploration: Observer A uses WASD, Observer B uses arrow keys. Their tool ownership and clue permissions are asymmetric; A can reveal the rule and gravity notes, B can reveal the spectrum note. Both players’ nearby regions stream, and a shared camera follows them while keeping them close enough to explore together. Challenge links carry an expedition seed and coordinates.
 
 ## World Weaver
 
@@ -20,7 +20,7 @@ Regenerate/evaluate locally with `python training/train_world_weaver.py` and `py
 
 Each expedition seed is 128-bit and created with Web Crypto. Chunk coordinates and seed determine the terrain and descriptor. The player loads a 3×3 chunk neighborhood; moving away unmounts old geometry. Terrain heights derive from one continuous coordinate function, so chunk edges share height samples. Fifteen biome families alter landmark geometry, palette, weather and case descriptor.
 
-IndexedDB stores accepted descriptors by expedition coordinate and SHA-256 structural fingerprint. A fingerprint already present in the local archive is rejected and regenerated with a salted candidate. The exportable archive is local to this browser profile. This prevents a stored local repeat; it cannot guarantee uniqueness across other devices. Finite browser storage also cannot hold an infinite record, so export the history archive before clearing site data.
+IndexedDB stores accepted descriptors by expedition coordinate and SHA-256 structural fingerprint. A fingerprint already present in the local archive is rejected and regenerated with a salted candidate. The versioned archive exports both region and puzzle-case fingerprints and is local to this browser profile. This prevents a stored local environment repeat; it cannot guarantee uniqueness across other devices. Finite browser storage also cannot hold an infinite record, so export the history archive before clearing site data.
 
 ## Cases and progression
 
@@ -45,7 +45,7 @@ npm run build
 
 ## Testing
 
-Vitest covers deterministic generation, bounded chunk neighborhoods, model outputs, terrain function stability, case validation, solver reachability, wrong/partial states, and reward scaling. See [TESTING.md](TESTING.md). The browser game has been manually checked in local and live builds for region entry, tool clues, gate state, and progression UI; no external player study is claimed.
+Vitest covers deterministic generation, all biome and topology labels, bounded chunk neighborhoods, model outputs, terrain edge sampling, case validation, solver reachability, wrong/partial states, and reward scaling. See [TESTING.md](TESTING.md) for the browser audit. No external player study is claimed.
 
 ## Limitations
 

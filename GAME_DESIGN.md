@@ -6,6 +6,6 @@
 
 **Tools:** Echo Lens cycles Past/Present/Future and expands a signal pulse; Resonance cycles three audible tones; Gravity cycles down/east/up/west and moves the gate shard; Prism cycles amber/cyan/violet light; Chrono records and restores a three-tool arrangement.
 
-**Social mode:** Dual Observer shares the world and camera. A walks with WASD and sees rule/gravity clues; B walks with arrows and sees spectrum evidence. This is local shared-keyboard play, with no network service.
+**Social mode:** Dual Observer shares the world and a camera that follows their midpoint. A walks with WASD and sees rule/gravity clues; B walks with arrows and sees spectrum evidence. Tool ownership is enforced, and the second Observer stays within ten world units so both remain in the streamed neighborhood and shared view. This is local shared-keyboard play, with no network service.
 
 **Narrative:** The First Signal fractured reality after explorers mistook partial observations for universal laws. Each solved gate adds one rule fragment to the Codex. Narrative prose is intentionally sparse in this first playable slice.
