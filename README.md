@@ -4,6 +4,8 @@ A compact 3D browser game about deciding which interruptions deserve your attent
 
 ## Play
 
+**Live game:** [signal-noise-focus-room.vercel.app](https://signal-noise-focus-room.vercel.app/)
+
 Choose one of three short shifts: **Exam Tomorrow**, **Group Project Chaos**, or **Deadline Storm**. Each has locally authored messages with evidence and a ground-truth best response. The Echo Lens reveals the rationale twice per shift. Focus Mode protects a brief work interval. Your decisions change assignment progress, debt, the room’s atmosphere, and the final score. Your personal best is saved in this browser.
 
 The 3D room is a stylised study diorama. Orbit with pointer drag; use the clearly labeled decision buttons for reliable mouse, keyboard, and touch access. No account, API key, or external game service is needed.
@@ -31,7 +33,7 @@ Scenario data and decision outcomes are covered by Vitest tests. The room is gen
 
 ## Known limitations
 
-The room is an interactive 3D scene and can be orbited, while decisions use accessible UI buttons rather than dragging notification objects into physical stations. The Focus Mode timer is short and visual. Audio is not included. No external player study has been conducted. Vercel URL will be added after a verified deployment.
+The room is an interactive 3D scene and can be orbited, while decisions use accessible UI buttons rather than dragging notification objects into physical stations. The Focus Mode timer is short and visual. Audio is not included. No external player study has been conducted. The Devpost thumbnail is provided as SVG; convert it to PNG/JPG for platforms that require raster images.
 
 ## Credits
 
