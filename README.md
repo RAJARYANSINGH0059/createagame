@@ -10,6 +10,24 @@ Continue a saved run, start a fresh expedition, or open a challenge link. Walk w
 
 Turn on **Dual Observer** for local shared-keyboard exploration: Observer A uses WASD, Observer B uses arrow keys. Their tool ownership and clue permissions are asymmetric; A can reveal the rule and gravity notes, B can reveal the spectrum note. Both players’ nearby regions stream, and a shared camera follows them while keeping them close enough to explore together. Challenge links carry an expedition seed and coordinates.
 
+## Screenshots and gameplay video
+
+The captioned gameplay tour below is an animated GIF assembled from live gameplay captures. Its subtitles describe the goal visible in each scene: starting an expedition, surveying a gate, testing a clue with Echo Lens, and checking the streamed neighborhood in the atlas.
+
+![Captioned Odd Signal gameplay tour: start an expedition, observe a signal gate, test the Echo Lens, and open the world atlas](public/media/odd-signal-captioned-tour.gif)
+
+<p align="center">
+  <img src="public/media/odd-signal-title.jpg" alt="Odd Signal title screen with the larger game logo and expedition controls" width="48%" />
+  <img src="public/media/odd-signal-gameplay.jpg" alt="Live 3D frontier with a signal gate and case panel" width="48%" />
+</p>
+<p align="center"><sub>Title screen — start or continue an expedition.</sub> &nbsp; <sub>Frontier — inspect the generated biome and gate settings.</sub></p>
+
+<p align="center">
+  <img src="public/media/odd-signal-experiment.jpg" alt="Echo Lens experiment revealing a field note about the resonance anchor" width="48%" />
+  <img src="public/media/odd-signal-atlas.jpg" alt="Local atlas showing the active region and streamed neighbors" width="48%" />
+</p>
+<p align="center"><sub>Experiment — use Echo Lens and read the newly revealed clue.</sub> &nbsp; <sub>Atlas — inspect the active chunk and nearby frontier regions.</sub></p>
+
 ## World Weaver
 
 World Weaver is a compact 16→32→15 feed-forward classifier trained locally with PyTorch on 9,000 synthetic seed-score descriptors (7,200 train, 1,800 held-out; 28 epochs). It predicts one of 15 biome classes from 15 seeded candidate scores and expedition progression. The checked-in JSON weights are used for browser inference. Held-out accuracy was 85.9%; an independent 1,800-example check reached 81.9%. These are synthetic-data metrics, not evidence of human-level world design. The model proposes the biome; deterministic geometry and the puzzle validator remain authoritative. Invalid or missing weights fall back to a deterministic biome choice.
@@ -49,7 +67,7 @@ Vitest covers deterministic generation, all biome and topology labels, bounded c
 
 ## Limitations
 
-The game streams an endless grid but currently uses one continuous terrain function and five landmark topology families rather than a fully authored ecosystem for each of the 15 biomes. Physics tools affect the gate and puzzle state; there is no general rigid-body sandbox. Local co-op shares one browser and one view; it is not online multiplayer. The solver validates a small three-setting combination puzzle, not arbitrary generated multi-step state graphs. The SVG thumbnail must be converted to PNG/JPG for submission sites that require raster images. A public demo video and genuine screenshot set have not been recorded.
+The game streams an endless grid but currently uses one continuous terrain function and five landmark topology families rather than a fully authored ecosystem for each of the 15 biomes. Physics tools affect the gate and puzzle state; there is no general rigid-body sandbox. Local co-op shares one browser and one view; it is not online multiplayer. The solver validates a small three-setting combination puzzle, not arbitrary generated multi-step state graphs. The SVG thumbnail must be converted to PNG/JPG for submission sites that require raster images.
 
 ## Credits
 
