@@ -3,10 +3,8 @@ import {useFrame} from '@react-three/fiber';
 import * as T from 'three';
 
 // [x, z, halfWidth, halfDepth], padded by the car radius
-const BOXES:number[][]=[
+export const BOXES:number[][]=[
   ...[[-54,-40],[52,36],[-50,45],[56,-40],...[-82,82].flatMap(x=>[-28,0,28].map(z=>[x,z])),...[-22,22].flatMap(x=>[-82,82].map(z=>[x,z]))].map(([x,z])=>[x,z,7.7,7.2])];
-export const hitsBuilding=(x:number,z:number)=>BOXES.some(([bx,bz,w,d])=>Math.abs(x-bx)<w&&Math.abs(z-bz)<d);
-
 // Square loops around the outer roads, driving on the left
 function lane(s:number,r:number,dir:number):[number,number,number]{
   const side=2*r,d=((s%(4*side))+4*side)%(4*side),i=Math.floor(d/side),t=d-i*side-r;

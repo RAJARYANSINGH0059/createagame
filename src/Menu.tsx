@@ -5,7 +5,7 @@ const CARS=['Morningstar Hatch','Wayfarer Sedan','Fieldnote SUV'];
 const TIMES:[number,string][]=[[9,'Morning'],[17.4,'Golden hour'],[21,'Night']];
 const REPO='https://github.com/RAJARYANSINGH0059/createagame';
 
-type Props={rain:boolean;setRain:(r:boolean)=>void;car:number;setCar:(n:number)=>void;route:string;setRoute:(r:string)=>void;session:string;setSession:(s:string)=>void;time:number;setTime:(t:number)=>void;best:number;start:()=>void};
+type Props={quality:number;setQuality:(n:number)=>void;live:()=>Promise<string>;rain:boolean;setRain:(r:boolean)=>void;car:number;setCar:(n:number)=>void;route:string;setRoute:(r:string)=>void;session:string;setSession:(s:string)=>void;time:number;setTime:(t:number)=>void;best:number;start:()=>void};
 type Item={name:string;sub:string;run:()=>void};
 
 export default function Menu(p:Props){
@@ -23,6 +23,8 @@ export default function Menu(p:Props){
     {name:'Car',sub:CARS[p.car],run:()=>p.setCar((p.car+1)%3)},
     {name:'Conditions',sub:`${TIMES[ti]?.[1]}`,run:()=>p.setTime(TIMES[(ti+1)%3][0])},
     {name:'Weather',sub:p.rain?'Rain':'Clear',run:()=>p.setRain(!p.rain)},
+    {name:'Graphics',sub:['Low','Medium','High'][p.quality],run:()=>p.setQuality((p.quality+1)%3)},
+    {name:'Live weather',sub:'From Open-Meteo',run:()=>{p.live().then(setInfo)}},
     {name:'Lap times',sub:best,run:()=>setInfo(`Best lap this visit: ${best}`)},
     {name:'Controls',sub:'Keyboard layout',run:()=>setInfo('W/S drive and brake, A/D steer, C camera, R reset, H help, E interact, Esc pause')},
     {name:'Credits',sub:'Original procedural content',run:()=>setInfo('Built with Three.js and React Three Fiber. Fictional cars and places.')}];
