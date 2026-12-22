@@ -1,6 +1,6 @@
 # OpenRoad
 
-A compact browser driving experience set in a fictional Bengaluru neighbourhood. Built with original procedural geometry, no third party models, and a deliberately lightweight scene.
+A lightweight browser driving simulator with an original circuit time trial and a fictional Bengaluru free-drive district. Built from procedural geometry with no third-party vehicle models or paid asset dependencies.
 
 **Play:** https://openroad-gamma.vercel.app
 
@@ -20,8 +20,10 @@ npm run dev
 
 ## Current experience
 
-- Procedurally generated compact street grid, buildings, fuel pumps, and everyday vehicles
-- Keyboard driving, reverse, steering, wheel animation, and chase camera
+- Procedurally generated club circuit and compact Bengaluru-inspired street district
+- Three selectable fictional everyday vehicle profiles
+- Keyboard driving, reverse, steering, animated wheels, and chase, cockpit, and hood camera views
+- Circuit time-trial session with lap timing and track map
 - Live speed and fuel displays, district map, landmark interactions, and simple mission tracking
 - Fuel top-ups, cafe orders, parking challenge, and time-of-day settings
 
