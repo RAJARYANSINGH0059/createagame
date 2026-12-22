@@ -1,21 +1,21 @@
-# Demo script (90 seconds)
+# 90-second demo script
 
-**0–8s:** Open on the miniature study. “I sat down to finish an assignment. Then every notification wanted to be the most important thing in the room.”
+**0–8s:** “This is ODD SIGNAL, a world where nobody has the full picture.” Show title and the starfield frontier.
 
-**8–18s:** Select Exam Tomorrow and show the task, timer, and first incoming signal. “Signal//Noise turns that familiar attention split into a quick decision game.”
+**8–18s:** Start an expedition and walk across the first region. “Each region is seeded, streamed around you, and remembered locally.”
 
-**18–30s:** Read the message and its context; activate Echo Lens. “The message alone is not the whole story. A limited Echo Lens reveals what can wait and what cannot.”
+**18–30s:** Show the fractured gate and field case. “The gate has three anchors. The explanation is incomplete on purpose.”
 
-**30–42s:** Batch the family check-in, then show the urgent security alert and choose NOW. “Batch useful things for a break. Respond immediately when the evidence says it matters.”
+**30–42s:** Pulse Echo Lens and cycle Resonance. “The lens reveals traces; the resonator tests whether a hypothesis matches the world.”
 
-**42–55s:** Show debt and focus shield. “Every needless switch adds Context-Switch Debt. Focus Mode gives the work a little breathing room.”
+**42–54s:** Shift gravity and prism. Show shard and seam reactions. “Each tool changes a different part of the environment.”
 
-**55–67s:** Mute the noisy group and explain the context. “A loud message is not automatically an urgent one.”
+**54–65s:** Reveal clues or hand Observer B the keyboard; switch clue role. “In local dual-observer mode, one person can see evidence the other cannot.”
 
-**67–77s:** Complete remaining signals; show assignment meter and room. “The room reacts as attention gets fragmented—or protected.”
+**65–75s:** Align anchors and test the gate. Show solved state, shards, Codex fragment.
 
-**77–86s:** Show results and score. “The goal is not to answer everything. It is to give each thing the attention it earned.”
+**75–85s:** Walk across a chunk boundary; show new biome and chunk coordinate. “Nearby chunks stream in and old geometry is released.”
 
-**86–90s:** Title card: “SIGNAL//NOISE — THE FOCUS ROOM.”
+**85–90s:** Title: “The world is the puzzle. Your assumptions are the obstacle.”
 
-Record the real browser gameplay. Upload to YouTube or Vimeo manually; no public video is included yet.
+Record actual browser gameplay and upload manually. No public video is currently claimed.

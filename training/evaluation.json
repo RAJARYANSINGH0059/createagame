@@ -1,0 +1,13 @@
+{
+  "dataset": "synthetic seed-score descriptors",
+  "examples": 9000,
+  "trainExamples": 7200,
+  "testExamples": 1800,
+  "epochs": 28,
+  "seed": 20261222,
+  "testAccuracy": 0.8588888645172119,
+  "testCrossEntropy": 0.45623186230659485,
+  "framework": "PyTorch 2.15.0+cpu CPU",
+  "independentEvaluationExamples": 1800,
+  "independentAccuracy": 0.8194444179534912
+}

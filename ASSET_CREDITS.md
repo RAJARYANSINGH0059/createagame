@@ -1,3 +1,3 @@
 # Asset credits
 
-The room is built from original Three.js primitive geometry, generated in code. Scenario text and UI copy were written for this project. UI icons come from lucide-react. DM Sans, DM Mono, and Playfair Display are requested from Google Fonts; system fallbacks are configured. No stock imagery or audio is included.
+The world is assembled from original procedural Three.js meshes and original SVG thumbnail art. Signal tones use the Web Audio API. Interface icons come from lucide-react. DM Mono, DM Sans, and Space Grotesk are optionally requested from Google Fonts; system fallbacks remain available. No external texture, model, sound, or puzzle asset is used.

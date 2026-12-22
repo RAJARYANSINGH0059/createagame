@@ -1,13 +1,11 @@
 # Game design
 
-**Premise:** A student tries to finish a real task while a room fills with signals.
+**Problem:** Shared work can fail when each person has partial evidence and interprets it as the whole truth. **Player fantasy:** an Observer in a fractured reality where rules can be measured, compared, and tested.
 
-**Loop:** Read a signal and its contextual clue → optionally spend one Echo Lens charge to reveal the authored rationale → choose NOW, BATCH, or MUTE → watch work progress and Context-Switch Debt change → handle the next signal before time runs out.
+**Loop:** enter a streamed region → read the case setup → inspect hidden traces with Echo Lens → pulse a resonance → redirect gravity → tune the prism → compare the anchors → test the gate → archive the discovered rule and shards → continue into adjacent chunks.
 
-**Scenarios:** Exam Tomorrow (5 signals), Group Project Chaos (5), and Deadline Storm (6). Urgent account, team, or deadline changes use NOW; useful but non-blocking requests use BATCH; low-value or no-action noise uses MUTE. Signals include a sender, message, context, correct action, urgency, and explanation.
+**Tools:** Echo Lens cycles Past/Present/Future and expands a signal pulse; Resonance cycles three audible tones; Gravity cycles down/east/up/west and moves the gate shard; Prism cycles amber/cyan/violet light; Chrono records and restores a three-tool arrangement.
 
-**Feedback:** Correct decisions give more work progress. An unnecessary NOW costs more debt. The room's dust and Focus Core lighting respond to debt and Focus Mode. Echo Lens exposes the rationale without changing the ground truth.
+**Social mode:** Dual Observer shares the world and camera. A walks with WASD and sees rule/gravity clues; B walks with arrows and sees spectrum evidence. This is local shared-keyboard play, with no network service.
 
-**Controls:** Choose decisions with buttons. Drag on the 3D scene to orbit it. Focus Mode is available once for twelve seconds. The timer and personal best are stored locally (best score only).
-
-**Accessibility:** High contrast labels, icons alongside words, touch-sized buttons, and reduced-motion CSS. The 3D scene is decorative to the core decision flow; WebGL is required for the room.
+**Narrative:** The First Signal fractured reality after explorers mistook partial observations for universal laws. Each solved gate adds one rule fragment to the Codex. Narrative prose is intentionally sparse in this first playable slice.

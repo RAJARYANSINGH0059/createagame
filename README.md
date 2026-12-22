@@ -1,18 +1,30 @@
-# SIGNAL//NOISE — THE FOCUS ROOM
+# ODD SIGNAL — The Unwritten Frontier
 
-A compact 3D browser game about deciding which interruptions deserve your attention. Read the message, look at the surrounding context, then place it in **NOW**, **BATCH**, or **MUTE**. Protecting focus leaves room for the assignment; reflexive switching creates Context-Switch Debt.
+**Explore the rules reality forgot to write.** Odd Signal is a local-first, procedural 3D exploration and puzzle game about coordination failures caused by fragmented information and conflicting assumptions.
 
 ## Play
 
-**Live game:** [signal-noise-focus-room.vercel.app](https://signal-noise-focus-room.vercel.app/)
+Production: [odd-signal-frontier.vercel.app](https://odd-signal-frontier.vercel.app/) (stable URL will be confirmed after deployment)
 
-Choose one of three short shifts: **Exam Tomorrow**, **Group Project Chaos**, or **Deadline Storm**. Each has locally authored messages with evidence and a ground-truth best response. The Echo Lens reveals the rationale twice per shift. Focus Mode protects a brief work interval. Your decisions change assignment progress, debt, the room’s atmosphere, and the final score. Your personal best is saved in this browser.
+Start an expedition, walk with **WASD**, and experiment with five tools: Echo Lens, Resonance Probe, Gravity Shifter, Prism, and Chrono Marker. Every signal gate has three hidden settings. The tools reveal different evidence and alter the 3D gate. Test the combination, open the gate, earn shards, and add its rule to the Codex. Walk past a chunk edge to stream the next deterministic region.
 
-The 3D room is a stylised study diorama. Orbit with pointer drag; use the clearly labeled decision buttons for reliable mouse, keyboard, and touch access. No account, API key, or external game service is needed.
+Turn on **Dual Observer** for local shared-keyboard exploration: Observer A uses WASD, Observer B uses arrow keys. Their clue permissions are asymmetric; A can reveal the rule and gravity notes, B can reveal the spectrum note. Challenge links carry an expedition seed and coordinates.
 
-## Technology
+## World Weaver
 
-React, TypeScript, Vite, Three.js, React Three Fiber, Drei, and lucide-react. No external AI; scenarios and scoring run locally.
+World Weaver is a compact 16→32→15 feed-forward classifier trained locally with PyTorch on 9,000 synthetic seed-score descriptors (7,200 train, 1,800 held-out; 28 epochs). It predicts one of 15 biome classes from 15 seeded candidate scores and expedition progression. The checked-in JSON weights are used for browser inference. Held-out accuracy was 85.9%; an independent 1,800-example check reached 81.9%. These are synthetic-data metrics, not evidence of human-level world design. The model proposes the biome; deterministic geometry and the puzzle validator remain authoritative. Invalid or missing weights fall back to a deterministic biome choice.
+
+Regenerate/evaluate locally with `python training/train_world_weaver.py` and `python training/evaluate_model.py` (PyTorch required only for training). The deployed game uses bundled JSON weights and makes no inference API calls.
+
+## Generation and memory
+
+Each expedition seed is 128-bit and created with Web Crypto. Chunk coordinates and seed determine the terrain and descriptor. The player loads a 3×3 chunk neighborhood; moving away unmounts old geometry. Terrain heights derive from one continuous coordinate function, so chunk edges share height samples. Fifteen biome families alter landmark geometry, palette, weather and case descriptor.
+
+IndexedDB stores accepted descriptors by expedition coordinate and SHA-256 structural fingerprint. A fingerprint already present in the local archive is rejected and regenerated with a salted candidate. The exportable archive is local to this browser profile. This prevents a stored local repeat; it cannot guarantee uniqueness across other devices. Finite browser storage also cannot hold an infinite record, so export the history archive before clearing site data.
+
+## Cases and progression
+
+Each generated gate combines a resonance value (3 choices), gravity vector (4), and spectrum (3): 36 possible combinations. A deterministic enumerative solver verifies one reachable target before a case is shown. Five narrative families and ten named case titles rotate through the stream. Difficulty rises with solved cases and distance, capped at tier 10. Gate rewards add signal shards and a Codex entry. Progress is saved in localStorage; region fingerprints are saved separately in IndexedDB.
 
 ## Run locally
 
@@ -23,18 +35,22 @@ npm run test
 npm run build
 ```
 
-## Scoring
+## Controls
 
-The score is bounded from 0 to 1,000 and combines completed work, correct decisions, context debt, and messages safely batched. The debt is a game abstraction, not a clinical measure. See [SCORING.md](SCORING.md).
+- Observer A: WASD.
+- Observer B in Dual Observer: arrow keys.
+- Tool buttons: mouse, touch, or keyboard focus and Enter/Space.
+- Case gates: **TEST THE GATE** after aligning the three anchors.
+- Atlas, Codex, and World History: top-right buttons.
 
-## Validation
+## Testing
 
-Scenario data and decision outcomes are covered by Vitest tests. The room is generated from local geometry and does not require model or texture downloads. See [TESTING.md](TESTING.md).
+Vitest covers deterministic generation, bounded chunk neighborhoods, model outputs, terrain function stability, case validation, solver reachability, wrong/partial states, and reward scaling. See [TESTING.md](TESTING.md). The browser game has been manually checked in local and live builds for region entry, tool clues, gate state, and progression UI; no external player study is claimed.
 
-## Known limitations
+## Limitations
 
-The room is an interactive 3D scene and can be orbited, while decisions use accessible UI buttons rather than dragging notification objects into physical stations. The Focus Mode timer is short and visual. Audio is not included. No external player study has been conducted. The Devpost thumbnail is provided as SVG; convert it to PNG/JPG for platforms that require raster images.
+The game streams an endless grid but currently uses one continuous terrain function and five landmark topology families rather than a fully authored ecosystem for each of the 15 biomes. Physics tools affect the gate and puzzle state; there is no general rigid-body sandbox. Local co-op shares one browser and one view; it is not online multiplayer. The solver validates a small three-setting combination puzzle, not arbitrary generated multi-step state graphs. The SVG thumbnail must be converted to PNG/JPG for submission sites that require raster images. A public demo video and genuine screenshot set have not been recorded.
 
 ## Credits
 
-All game writing, scenario data, and geometry are original for this project. Fonts are loaded from Google Fonts with browser fallbacks; gameplay remains usable without them. See [ASSET_CREDITS.md](ASSET_CREDITS.md).
+Original game writing, procedural geometry, and SVG thumbnail. Icons use lucide-react. Fonts use optional Google Fonts with system fallbacks. No stock media or external game API is used.
