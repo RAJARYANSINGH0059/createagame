@@ -3,3 +3,79 @@
 @media(max-width:850px){.topbar{height:62px;padding:0 16px}.top-center{display:none}.landing{left:50%;top:53%;transform:translate(-50%,-50%);padding:25px 24px 18px;width:min(480px,calc(100% - 28px))}.landing h1{font-size:68px}.world-hud{top:73px;left:12px;right:12px;gap:12px;padding:9px}.hud-loc{min-width:0;flex:1}.hud-loc>b{font-size:10px}.hud-loc small{font-size:7.5px}.hud-stat{padding-left:9px;min-width:45px}.hud-stat b{font-size:13px}.share-button{padding:7px}.case-panel{top:auto;right:10px;bottom:160px;transform:none;width:min(370px,calc(100% - 20px));padding:13px 14px}.case-panel h2{font-size:17px;margin:9px 0 4px}.case-panel>p{font-size:9px}.objective{margin:8px 0}.anchors>div{padding:6px 5px}.anchors b{font-size:8px}.anchors>div>span,.anchors small{font-size:7px}.clue-list{max-height:58px}.tool-dock{bottom:26px;width:calc(100% - 20px);min-width:0;padding:9px}.tool{padding:7px 5px}.tool b{font-size:7.5px}.tool small{font-size:6.5px}.tool-actions{font-size:6.5px;margin-top:7px}.sync-button{padding:8px;font-size:7px}.message-toast{bottom:375px;max-width:90%;white-space:normal;text-align:center}.world-bottom{left:12px;right:12px;bottom:8px;font-size:6.5px}.world-bottom span:first-child{display:none}.landing-foot{font-size:6.5px}.protocol{font-size:7px}}
 @media(max-width:460px){.case-panel{bottom:205px;padding:11px 12px}.case-panel h2{font-size:15px}.case-panel>p{line-height:1.45}.objective{padding:6px 8px}.anchors{gap:4px}.anchors>div>span{font-size:7px}.anchors small{font-size:6.5px}.dock-title span:last-child{display:none}.tool-dock{bottom:23px}.tool-row{gap:3px}.tool{padding:6px 4px}.tool-icon{margin-bottom:3px}.tool-icon svg{width:15px;height:15px}.tool-actions>span{max-width:38%}.sync-button{font-size:7.5px;padding:8px 6px}.world-bottom{font-size:6.5px}.hud-loc small{max-width:125px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.landing{padding:23px 20px 16px}.landing h1{font-size:61px}.landing-copy{font-size:11px;margin:17px 0}.drawer{padding:44px 18px 20px}}
 .tool:disabled,.sync-button:disabled{opacity:.48;cursor:wait;transform:none}.tool:disabled:hover,.sync-button:disabled:hover{border-color:#d7e6dc1b;background:#edf4ef05}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Give the in-game identity and readable HUD copy more room. */
+.sigil{font-size:16px;letter-spacing:2.3px}
+.sigil-eye{font-size:30px}
+.top-overline{font-size:9px}
+.top-center b{font-size:12px}
+.hud-loc .overline{font-size:9px}
+.hud-loc>b{font-size:14px}
+.hud-loc small{font-size:9px}
+.hud-stat span{font-size:9px}
+.hud-stat b{font-size:18px}
+.share-button{font-size:9px}
+.case-head,.case-head .overline{font-size:9px}
+.observer-switch{font-size:8px}
+.observer-switch button{font-size:10px}
+.case-panel h2{font-size:22px}
+.case-panel>p{font-size:12px}
+.objective span{font-size:9px}
+.objective b{font-size:11px}
+.anchors>div>span{font-size:8px}
+.anchors b{font-size:12px}
+.anchors small{font-size:7px}
+.clue span{font-size:8px}
+.clue p{font-size:11px}
+.case-footer{font-size:8px}
+.dock-title{font-size:9px}
+.tool b{font-size:8px}
+.tool small{font-size:7.5px}
+.tool-actions{font-size:8px}
+.sync-button{font-size:9px}
+.drawer>.overline,.drawer-stat span{font-size:9px}
+.drawer>p{font-size:13px}
+.drawer-stat b{font-size:11px}
+.map-grid span{font-size:11px}
+.map-grid small{font-size:8px}
+.codex-entry span{font-size:9px}
+.codex-entry b{font-size:13px}
+.export-button{font-size:10px}
+
+@media(max-width:850px){
+ .sigil{font-size:15px}
+ .sigil-eye{font-size:28px}
+ .hud-loc .overline{font-size:8px}
+ .hud-loc>b{font-size:12px}
+ .hud-loc small{font-size:8px}
+ .hud-stat span{font-size:8px}
+ .hud-stat b{font-size:15px}
+ .share-button{font-size:8px}
+ .case-panel h2{font-size:19px}
+ .case-panel>p{font-size:11px}
+ .objective span{font-size:8px}
+ .objective b{font-size:10px}
+ .anchors>div>span{font-size:7.5px}
+ .anchors b{font-size:10px}
+ .anchors small{font-size:7px}
+ .clue span{font-size:7.5px}
+ .clue p{font-size:10px}
+ .case-footer{font-size:7px}
+ .dock-title{font-size:8px}
+ .tool b{font-size:8px}
+ .tool small{font-size:7px}
+ .tool-actions{font-size:7px}
+ .sync-button{font-size:8px}
+}
+@media(max-width:460px){
+ .sigil{font-size:14px;letter-spacing:1.8px}
+ .sigil-eye{font-size:26px}
+ .case-panel h2{font-size:17px}
+ .case-panel>p{font-size:10px}
+ .objective b{font-size:9px}
+ .anchors>div>span{font-size:7px}
+ .anchors b{font-size:9px}
+ .anchors small{font-size:6.5px}
+ .tool b{font-size:7.5px}
+ .tool small{font-size:6.75px}
+}
