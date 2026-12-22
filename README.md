@@ -1,6 +1,6 @@
 # OpenRoad
 
-A compact browser driving experience set in a fictional Bengaluru neighbourhood. Built with original procedural geometry, no third party models, and a deliberately lightweight scene.
+A compact browser driving experience set in a fictional Bengaluru neighbourhood. Built with original procedural geometry, no third party models, and a deliberately lightweight scene.\n\n**Play:** https://openroad-gamma.vercel.app
 
 ## Run locally
 
@@ -50,3 +50,4 @@ npm run preview
 ## Credits
 
 All displayed buildings, vehicle geometry, road layout, signs, and interactions are original procedural work for OpenRoad. No third-party game assets or models are used. UI icons are from Lucide (ISC). Fonts load from Google Fonts: DM Sans, DM Mono, Playfair Display.
+
